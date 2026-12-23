@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+serde_json = { path = "crates/serde_json" }
+map = { path = "crates/map" }
+other = { path = "crates/other" }
+path = { path = "crates/path" }
+raw_ptr = { path = "crates/raw_ptr" }
+sorting = { path = "crates/sorting" }

@@ -1,0 +1,12 @@
+[package]
+name = "mato_tools"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+map.workspace = true
+other.workspace = true
+path.workspace = true
+raw_ptr.workspace = true
+sorting.workspace = true
